@@ -7,7 +7,7 @@
     "format": "prettier --write .",
     "check": "prettier --check .",
     "test": "bun test",
-    "test:dev": "bun test --watch 2025",
+    "test:dev": "bun test --watch 2026",
     "test:utils": "NODE_ENV=production bun test --watch --coverage utils/*"
   },
   "devDependencies": {
